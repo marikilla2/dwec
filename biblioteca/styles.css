@@ -1,0 +1,18 @@
+.libro {
+  padding: 8px;
+  margin: 4px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  list-style: none;
+}
+.prestado {
+  color: gray;
+  text-decoration: line-through;
+}
+.encima {
+  border-color: orange;
+  background: #fff3e0;
+}
+.seleccionado {
+  background: #d4f5d4;
+}
