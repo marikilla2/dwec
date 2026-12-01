@@ -1,0 +1,15 @@
+.alumno {
+  padding: 8px;
+  margin: 4px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  list-style: none;
+  cursor: pointer;
+}
+.suspenso {
+  color: #b91c1c;
+}
+.activo {
+  background: #1d4ed8;
+  color: white;
+}

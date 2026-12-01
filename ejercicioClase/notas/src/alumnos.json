@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lucía",
+    "curso": "DAW",
+    "nota": 7.5,
+    "asignaturas": ["DWEC", "DWES"],
+    "contacto": { "email": "lucia@ies.es", "ciudad": "Málaga" }
+  },
+  {
+    "id": 2,
+    "nombre": "Pablo",
+    "curso": "DAM",
+    "nota": 4.2,
+    "asignaturas": ["PMDM"],
+    "contacto": { "email": "pablo@ies.es", "ciudad": "Sevilla" }
+  },
+  {
+    "id": 3,
+    "nombre": "Sara",
+    "curso": "DAW",
+    "nota": 9.1,
+    "asignaturas": ["DWEC", "DIW", "DWES"],
+    "contacto": { "email": "sara@ies.es", "ciudad": "Málaga" }
+  },
+  {
+    "id": 4,
+    "nombre": "Iván",
+    "curso": "DAM",
+    "nota": 5,
+    "asignaturas": ["PMDM", "PSP"],
+    "contacto": { "email": "ivan@ies.es", "ciudad": "Granada" }
+  },
+  {
+    "id": 5,
+    "nombre": "Elena",
+    "curso": "DAW",
+    "nota": 3.8,
+    "asignaturas": ["DIW"],
+    "contacto": { "email": "elena@ies.es", "ciudad": "Málaga" }
+  },
+  {
+    "id": 6,
+    "nombre": "Marcos",
+    "curso": "DAM",
+    "nota": 6.4,
+    "asignaturas": ["PSP"],
+    "contacto": { "email": "marcos@ies.es", "ciudad": "Córdoba" }
+  }
+]
