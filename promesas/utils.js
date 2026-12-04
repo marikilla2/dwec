@@ -6,7 +6,8 @@ export const parseToPersonClass = (personas) => {
     if (people === null || people === undefined || Object.keys(people) === 0) {
       reject("The people literal object is not ok");
     } else {
-      const arrayPersona = Object.values(people).map((person) => {
+      const valores = Object.values(people);
+      const arrayPersona = valores.map((person) => {
         return new Person(person.nombre, person.edad);
       });
       resolve(arrayPersona);
